@@ -1,0 +1,67 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "zygo",
+  "description": "The zygo marketplace: the first-party zygo plugins, act-lite and structured-dialog.",
+  "owner": {
+    "name": "act101",
+    "url": "https://github.com/act101-ai"
+  },
+  "plugins": [
+    {
+      "name": "act-lite",
+      "source": "./plugins/act-lite",
+      "description": "AST-aware code queries, code-health and dependency analysis for AI agents across 43 languages: skeletons, symbols, repository outlines, definitions, references and callers; structural patterns, hotspots and duplicated code; and file dependency graphs, cycles, coupling and impact, over MCP.",
+      "version": "1.2.9"
+    },
+    {
+      "name": "structured-dialog",
+      "source": {
+        "source": "github",
+        "repo": "act101-ai/structured-dialog"
+      },
+      "description": "The structured-dialog output style: a fixed, short form for the answers of the agent."
+    },
+    {
+      "name": "zygo",
+      "source": "./plugins/zygo",
+      "description": "zygo commands and the zygo-cli skill",
+      "version": "0.6.7-rc.2"
+    },
+    {
+      "name": "zygo-compact",
+      "source": "./plugins/zygo-compact",
+      "description": "The zygo MCP tool compact: the agent asks zygo to compact the conversation at a boundary of its work.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "zygo-hud",
+      "source": "./plugins/zygo-hud",
+      "description": "The zygo status line segments of line 1: work, model, context, spend, cache, run time and the other segments of the HUD.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "zygo-mail",
+      "source": "./plugins/zygo-mail",
+      "description": "zygo workspace mail: the MCP tools mail_send, mail_read and mail_list, the verb mail, and the status line segments name and mail.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "zygo-shaping",
+      "source": "./plugins/zygo-shaping",
+      "description": "The zygo output shaping filters: the views of cargo test, pytest and go test runs, and repeated lines counted.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "zygo-work",
+      "source": "./plugins/zygo-work",
+      "description": "zygo work units: the guards of a unit of work.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "zygo-workspace",
+      "source": "./plugins/zygo-workspace",
+      "description": "zygo workspaces: the MCP tool workspace_down, which stops the workspace of a pane member.",
+      "version": "1.0.0"
+    }
+  ]
+}
