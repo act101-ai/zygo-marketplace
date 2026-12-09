@@ -9,9 +9,12 @@
   "plugins": [
     {
       "name": "act-lite",
-      "source": "./plugins/act-lite",
-      "description": "AST-aware code queries, code-health and dependency analysis for AI agents across 43 languages: skeletons, symbols, repository outlines, definitions, references and callers; structural patterns, hotspots and duplicated code; and file dependency graphs, cycles, coupling and impact, over MCP.",
-      "version": "1.3.11"
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/act101-ai/act-lite.git",
+        "path": "plugin"
+      },
+      "description": "AST-aware code queries, code-health and dependency analysis for AI agents across 43 languages: skeletons, symbols, repository outlines, definitions, references and callers; structural patterns, hotspots and duplicated code; and file dependency graphs, cycles, coupling and impact, over MCP."
     },
     {
       "name": "structured-dialog",
@@ -19,13 +22,13 @@
         "source": "github",
         "repo": "act101-ai/structured-dialog"
       },
-      "description": "The structured-dialog output style: a fixed, short form for the answers of the agent."
+      "description": "An output style for low-cost dialog between an operator and an agent: conclusion first, playback of what changed, visible open issues, one question with a default, causal order."
     },
     {
       "name": "zygo",
       "source": "./plugins/zygo",
       "description": "zygo commands and the zygo-cli skill",
-      "version": "0.8.5"
+      "version": "0.9.1"
     },
     {
       "name": "zygo-compact",
