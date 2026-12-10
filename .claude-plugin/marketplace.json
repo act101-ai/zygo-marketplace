@@ -28,7 +28,7 @@
       "name": "zygo",
       "source": "./plugins/zygo",
       "description": "zygo commands and the zygo-cli skill",
-      "version": "0.9.3"
+      "version": "0.9.5"
     },
     {
       "name": "zygo-compact",
